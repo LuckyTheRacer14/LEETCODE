@@ -14,6 +14,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityamahato14/AdiQuant/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/adityamahato14/AdiQuant/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/adityamahato14/AdiQuant/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/adityamahato14/AdiQuant/tree/master/0485-max-consecutive-ones) |
 | [0896-monotonic-array](https://github.com/adityamahato14/AdiQuant/tree/master/0896-monotonic-array) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/adityamahato14/AdiQuant/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -38,4 +39,5 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityamahato14/AdiQuant/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/adityamahato14/AdiQuant/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/adityamahato14/AdiQuant/tree/master/0283-move-zeroes) |
 <!---LeetCode Topics End-->
