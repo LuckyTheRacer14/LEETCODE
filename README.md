@@ -10,6 +10,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/adityamahato14/AdiQuant/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/adityamahato14/AdiQuant/tree/master/0485-max-consecutive-ones) |
 | [0896-monotonic-array](https://github.com/adityamahato14/AdiQuant/tree/master/0896-monotonic-array) |
@@ -30,4 +31,8 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/adityamahato14/AdiQuant/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
