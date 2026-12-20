@@ -14,6 +14,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/adityamahato14/AdiQuant/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0136-single-number](https://github.com/adityamahato14/AdiQuant/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/adityamahato14/AdiQuant/tree/master/0189-rotate-array) |
+| [0217-contains-duplicate](https://github.com/adityamahato14/AdiQuant/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/adityamahato14/AdiQuant/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/adityamahato14/AdiQuant/tree/master/0485-max-consecutive-ones) |
@@ -22,6 +23,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/adityamahato14/AdiQuant/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
@@ -35,6 +37,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/adityamahato14/AdiQuant/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/adityamahato14/AdiQuant/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
